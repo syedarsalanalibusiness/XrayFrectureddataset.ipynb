@@ -1,0 +1,5 @@
+After training in Colab, copy your trained YOLOv11 weight to this folder and name it exactly:
+
+best.pt
+
+The deployed FastAPI service loads backend/models/best.pt by default.
